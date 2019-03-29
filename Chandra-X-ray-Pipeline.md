@@ -1,7 +1,6 @@
-# Xpipe3
 A X-ray Chandra Code for Galaxy Clusters
 
-The code has three operational modes pre-process, imaging, analysis. The two last modes are depedent from files that comes from the previous modes.
+The code has three operational steps: pre-process, imaging, analysis. The two last modes are depedent from the previous modes
 
 ## Pre-process
 This is the first stage, it has 3 options:
