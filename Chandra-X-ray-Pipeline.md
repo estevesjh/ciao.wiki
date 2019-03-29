@@ -19,4 +19,4 @@ In this stage, it generates:
 This is the scientific stage, here, we compute some imporant phsyical parameters of the IntraClusterMedium (ICM) such as temperature, gass mass, mass, center position, dynamical state(w,csb).
 
 
-Under construction. Currently, all the notes and codes are a complete mess. It'll be ready in the near future.
+Under construction. This is the sketch plan for the code.
